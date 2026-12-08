@@ -67,8 +67,9 @@ optional nits or chase a higher score once real bugs are fixed.
 
 ## Members
 
-This council has exactly two members: the latest Claude Opus and the latest
-GPT Sol, both at high reasoning effort. Do not add a third provider or a
-Gemini delegate, and treat two providers as a full council. If either member
-is unavailable, report it instead of substituting. Score tables list only
-these two delegates.
+By default this council has two members: the latest Claude Opus and the latest
+GPT Sol, both at high reasoning effort. Treat two providers as a full council
+and do not add a Gemini delegate or any other third provider. If the user's
+instructions name council members, use exactly those instead, through the
+provider they name. If a member is unavailable, report it instead of
+substituting. Score tables list only the members used.
