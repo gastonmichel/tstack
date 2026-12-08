@@ -64,3 +64,11 @@ outcome.
 Do not let repeated reviews result in scope creep. It is your job to fight to
 keep scope limited. Never add tests or extract helpers solely to satisfy
 optional nits or chase a higher score once real bugs are fixed.
+
+## Members
+
+This council has exactly two members: the latest Claude Opus and the latest
+GPT Sol, both at high reasoning effort. Do not add a third provider or a
+Gemini delegate, and treat two providers as a full council. If either member
+is unavailable, report it instead of substituting. Score tables list only
+these two delegates.
